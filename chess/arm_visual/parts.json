@@ -1,0 +1,192 @@
+[
+  [
+    "base_link",
+    "visual_base_link_0",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "base_link",
+    "visual_base_link_1",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "shoulder_link",
+    "visual_shoulder_link_0",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "shoulder_link",
+    "visual_shoulder_link_1",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "shoulder_link",
+    "visual_shoulder_link_2",
+    "0.48667 0.67259 0.79509 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_0",
+    "0.8158 0.8158 0.8158 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_1",
+    "0.48667 0.67259 0.79509 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_2",
+    "0.48667 0.67259 0.79509 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_3",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_4",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_5",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_6",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "upper_arm_link",
+    "visual_upper_arm_link_7",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "forearm_link",
+    "visual_forearm_link_0",
+    "0.8158 0.8158 0.8158 1"
+  ],
+  [
+    "forearm_link",
+    "visual_forearm_link_1",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "forearm_link",
+    "visual_forearm_link_2",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "forearm_link",
+    "visual_forearm_link_3",
+    "0.48667 0.67259 0.79509 1"
+  ],
+  [
+    "forearm_link",
+    "visual_forearm_link_4",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "forearm_link",
+    "visual_forearm_link_5",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "forearm_link",
+    "visual_forearm_link_6",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "wrist_1_link",
+    "visual_wrist_1_link_0",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "wrist_1_link",
+    "visual_wrist_1_link_1",
+    "0.48667 0.67259 0.79509 1"
+  ],
+  [
+    "wrist_1_link",
+    "visual_wrist_1_link_2",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "wrist_2_link",
+    "visual_wrist_2_link_0",
+    "0.28463 0.28463 0.28463 1"
+  ],
+  [
+    "wrist_2_link",
+    "visual_wrist_2_link_1",
+    "0.48667 0.67259 0.79509 1"
+  ],
+  [
+    "wrist_2_link",
+    "visual_wrist_2_link_2",
+    "0.066388 0.066388 0.066388 1"
+  ],
+  [
+    "wrist_3_link",
+    "visual_wrist_3_link_0",
+    "0.8158 0.8158 0.8158 1"
+  ],
+  [
+    "robotiq_arg2f_base_link",
+    "visual_robotiq_arg2f_base_link_0",
+    "0.1365 0.14528 0.15854 1"
+  ],
+  [
+    "left_outer_knuckle",
+    "visual_left_outer_knuckle_0",
+    "0.17635 0.18532 0.19884 1"
+  ],
+  [
+    "left_outer_finger",
+    "visual_left_outer_finger_0",
+    "0.17635 0.18532 0.19884 1"
+  ],
+  [
+    "left_inner_finger",
+    "visual_left_inner_finger_0",
+    "0.17635 0.18532 0.19884 1"
+  ],
+  [
+    "left_inner_finger_pad",
+    "visual_left_inner_finger_pad_0",
+    "0.14969 0.16297 0.17635 1"
+  ],
+  [
+    "left_inner_knuckle",
+    "visual_left_inner_knuckle_0",
+    "0.17635 0.18532 0.19884 1"
+  ],
+  [
+    "right_outer_knuckle",
+    "visual_right_outer_knuckle_0",
+    "0.17635 0.18532 0.19884 1"
+  ],
+  [
+    "right_outer_finger",
+    "visual_right_outer_finger_0",
+    "0.17635 0.18532 0.19884 1"
+  ],
+  [
+    "right_inner_finger",
+    "visual_right_inner_finger_0",
+    "0.17635 0.18532 0.19884 1"
+  ],
+  [
+    "right_inner_finger_pad",
+    "visual_right_inner_finger_pad_0",
+    "0.14969 0.16297 0.17635 1"
+  ],
+  [
+    "right_inner_knuckle",
+    "visual_right_inner_knuckle_0",
+    "0.17635 0.18532 0.19884 1"
+  ]
+]

@@ -1,0 +1,36 @@
+{
+  "frames": 62,
+  "raw_yolo_exact": 56,
+  "neural_exact": 62,
+  "final_exact": 62,
+  "board_center_mm": {
+    "n": 1498,
+    "mean": 0.12623490030074175,
+    "median": 0.12915823697359052,
+    "p95": 0.23439678007349776,
+    "max": 0.9044546440039922,
+    "min": 0.007071582123044028
+  },
+  "knight_directed_deg": {
+    "n": 102,
+    "mean": 0.12417909152330554,
+    "median": 0.11474634248255358,
+    "p95": 0.2030089765910934,
+    "max": 0.20563980115231806,
+    "min": 0.006713440609179619
+  },
+  "table_instances": 486,
+  "table_reported": 486,
+  "table_located_within_15mm": 486,
+  "table_class_and_location_correct": 486,
+  "table_exact_frames": 62,
+  "table_error_mm": {
+    "n": 486,
+    "mean": 0.46156077893822467,
+    "median": 0.44434424871581685,
+    "p95": 0.8132067383187541,
+    "max": 0.8596874007776694,
+    "min": 0.06386834262036689
+  },
+  "table_failures": []
+}

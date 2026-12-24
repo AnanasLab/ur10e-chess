@@ -1,0 +1,1 @@
+{"train": {"n": 1676, "unique_crops": 1676, "unique_objects": 838, "scenes": 754}, "valid": {"n": 200, "unique_crops": 200, "unique_objects": 100, "scenes": 93}, "test": {"n": 110, "unique_crops": 110, "unique_objects": 110, "scenes": 96}, "latency": {"n": 200, "median": 1.3692974998775753, "p95": 1.4479310001206613, "name": "NVIDIA GeForce RTX 5090"}}

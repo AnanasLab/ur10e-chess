@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "fen": "3r4/P6k/8/8/3B4/8/8/7K b - - 0 1",
+  "moves": "Rxd4 a8=B",
+  "seed": 0,
+  "weights": {
+    "vision_grid.onnx": "11803025968e97655ee64fa432f95a2e9b522c81c562b960f6c5708bc11dee47",
+    "vision_yolo.onnx": "70d420a70e8b32e1fb0d250455382342ba5b37e519e62ed60487c969fbd5e3f0"
+  },
+  "sim_s": 22.926000000005036,
+  "reused_body": "man_d4",
+  "promotion_s": 11.451000000005957,
+  "transfers": 4,
+  "max_landing_mm": 1.4566154073190105
+}

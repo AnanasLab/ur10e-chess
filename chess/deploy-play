@@ -1,0 +1,16 @@
+#!/bin/bash
+# Publish code separately from game startup. Never alter a running installation.
+set -euo pipefail
+cd "$(dirname "$0")"
+release=${1:-"active-$(date +%Y%m%d-%H%M%S)"}
+[[ $release =~ ^[a-zA-Z0-9_-]+$ ]] || exit 2
+dest="chess-play/releases/$release"
+ssh robot-lab "set -eu; umask 077; mkdir -p $dest/variable/v2; cd $dest; source_root=\$HOME/chess-perception-experiments/lightfit-v3-dec11; cp -a --update=none \$source_root/variable/v2/{metric,leap} variable/v2/; cp -a --update=none \$source_root/assets ./"
+rsync -azR play on-stand server_launcher.py validate-stand validate_server.py isaac/*.py isaac/{run,probe,render,angles,trials} arm{.py,_model.json} assets.py scene.py envelopes.py layout.json \
+  motion.py players.py game.py table.py grasp_angles.py real_{io,plan,clock}.py real_clock.json \
+  play_real.py replay11.py match{6,11}/game.pgn live/*.py live/*.json photo_wood.jpg vision.py \
+  knight_axis/{__init__.py,model.py,old.pt} \
+  variable/v2/{bounds.py,colliders.json,overview_pose.py,training_inputs.py} \
+  perception3/{turn_view,engine,data,position,measure,scenes,refiner,recorded_views,shape_vote,knight_heading,placements}.py \
+  "robot-lab:$dest/"
+echo "Staged $dest. Verify before selecting this release."

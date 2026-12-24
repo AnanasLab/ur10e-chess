@@ -1,0 +1,214 @@
+{
+  "pieces": {
+    "dev": {
+      "frames": 21,
+      "raw_exact": 0,
+      "raw_squares": 1306,
+      "kit_exact": 16,
+      "kit_squares": 1335,
+      "distinct": 6,
+      "errors": {
+        "d8q>k": 4,
+        "e8k>q": 4,
+        "g2P>.": 1
+      }
+    },
+    "later": {
+      "frames": 13,
+      "raw_exact": 2,
+      "raw_squares": 813,
+      "kit_exact": 5,
+      "kit_squares": 816,
+      "distinct": 11,
+      "errors": {
+        "g2P>.": 4,
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "e8k>q": 3,
+        "d5q>k": 3,
+        "h8r>.": 4
+      }
+    },
+    "all": {
+      "frames": 34,
+      "raw_exact": 2,
+      "raw_squares": 2119,
+      "kit_exact": 21,
+      "kit_squares": 2151,
+      "distinct": 15,
+      "errors": {
+        "d8q>k": 4,
+        "e8k>q": 7,
+        "g2P>.": 5,
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "d5q>k": 3,
+        "h8r>.": 4
+      }
+    }
+  },
+  "rounded.onnx.65": {
+    "dev": {
+      "frames": 21,
+      "raw_exact": 0,
+      "raw_squares": 1288,
+      "kit_exact": 20,
+      "kit_squares": 1342,
+      "distinct": 6,
+      "errors": {
+        "d8q>k": 1,
+        "e8k>q": 1
+      }
+    },
+    "later": {
+      "frames": 13,
+      "raw_exact": 0,
+      "raw_squares": 805,
+      "kit_exact": 10,
+      "kit_squares": 826,
+      "distinct": 11,
+      "errors": {
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "e8k>q": 2,
+        "d5q>k": 2
+      }
+    },
+    "all": {
+      "frames": 34,
+      "raw_exact": 0,
+      "raw_squares": 2093,
+      "kit_exact": 30,
+      "kit_squares": 2168,
+      "distinct": 15,
+      "errors": {
+        "d8q>k": 1,
+        "e8k>q": 3,
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "d5q>k": 2
+      }
+    }
+  },
+  "sculpt.onnx.65": {
+    "dev": {
+      "frames": 21,
+      "raw_exact": 1,
+      "raw_squares": 1302,
+      "kit_exact": 21,
+      "kit_squares": 1344,
+      "distinct": 6,
+      "errors": {}
+    },
+    "later": {
+      "frames": 13,
+      "raw_exact": 0,
+      "raw_squares": 806,
+      "kit_exact": 10,
+      "kit_squares": 826,
+      "distinct": 11,
+      "errors": {
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "e8k>q": 2,
+        "d5q>k": 2
+      }
+    },
+    "all": {
+      "frames": 34,
+      "raw_exact": 1,
+      "raw_squares": 2108,
+      "kit_exact": 31,
+      "kit_squares": 2170,
+      "distinct": 15,
+      "errors": {
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "e8k>q": 2,
+        "d5q>k": 2
+      }
+    }
+  },
+  "regfit.onnx.35": {
+    "dev": {
+      "frames": 21,
+      "raw_exact": 0,
+      "raw_squares": 1300,
+      "kit_exact": 21,
+      "kit_squares": 1344,
+      "distinct": 6,
+      "errors": {}
+    },
+    "later": {
+      "frames": 13,
+      "raw_exact": 0,
+      "raw_squares": 810,
+      "kit_exact": 8,
+      "kit_squares": 824,
+      "distinct": 11,
+      "errors": {
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "h8r>.": 2,
+        "e8k>q": 2,
+        "d5q>k": 2
+      }
+    },
+    "all": {
+      "frames": 34,
+      "raw_exact": 0,
+      "raw_squares": 2110,
+      "kit_exact": 29,
+      "kit_squares": 2168,
+      "distinct": 15,
+      "errors": {
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "h8r>.": 2,
+        "e8k>q": 2,
+        "d5q>k": 2
+      }
+    }
+  },
+  "metric.onnx.35": {
+    "dev": {
+      "frames": 21,
+      "raw_exact": 0,
+      "raw_squares": 1301,
+      "kit_exact": 21,
+      "kit_squares": 1344,
+      "distinct": 6,
+      "errors": {}
+    },
+    "later": {
+      "frames": 13,
+      "raw_exact": 0,
+      "raw_squares": 810,
+      "kit_exact": 8,
+      "kit_squares": 821,
+      "distinct": 11,
+      "errors": {
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "e8k>q": 3,
+        "d5q>k": 3,
+        "h8r>.": 3
+      }
+    },
+    "all": {
+      "frames": 34,
+      "raw_exact": 0,
+      "raw_squares": 2111,
+      "kit_exact": 29,
+      "kit_squares": 2165,
+      "distinct": 15,
+      "errors": {
+        "a8r>n": 1,
+        "b8n>r": 1,
+        "e8k>q": 3,
+        "d5q>k": 3,
+        "h8r>.": 3
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 1,
+    "success": true,
+    "plies": 7,
+    "maximum_mm": 1.4136587073003926
+  },
+  {
+    "seed": 2,
+    "success": true,
+    "plies": 7,
+    "maximum_mm": 1.4503314601954207
+  },
+  {
+    "seed": 3,
+    "success": true,
+    "plies": 7,
+    "maximum_mm": 2.402676533917388
+  }
+]

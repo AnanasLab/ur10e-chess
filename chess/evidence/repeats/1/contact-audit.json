@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "hz": 50.0,
+    "transfers": 8,
+    "samples": 181,
+    "bilateral": 181,
+    "other_contacts": 0,
+    "min_base_mm": 10.104677892265844
+  },
+  "rows": [
+    {
+      "body": "man_e2",
+      "samples": 18,
+      "bilateral": 18,
+      "other": [],
+      "min_base_mm": 10.152428109822342
+    },
+    {
+      "body": "man_e7",
+      "samples": 18,
+      "bilateral": 18,
+      "other": [],
+      "min_base_mm": 10.104677892265844
+    },
+    {
+      "body": "man_d1",
+      "samples": 36,
+      "bilateral": 36,
+      "other": [],
+      "min_base_mm": 94.41552644712277
+    },
+    {
+      "body": "man_b8",
+      "samples": 20,
+      "bilateral": 20,
+      "other": [],
+      "min_base_mm": 73.18823992061296
+    },
+    {
+      "body": "man_f1",
+      "samples": 27,
+      "bilateral": 27,
+      "other": [],
+      "min_base_mm": 94.05995215119374
+    },
+    {
+      "body": "man_g8",
+      "samples": 19,
+      "bilateral": 19,
+      "other": [],
+      "min_base_mm": 73.07433300455963
+    },
+    {
+      "body": "man_f7",
+      "samples": 22,
+      "bilateral": 22,
+      "other": [],
+      "min_base_mm": 73.05583441790438
+    },
+    {
+      "body": "man_d1",
+      "samples": 21,
+      "bilateral": 21,
+      "other": [],
+      "min_base_mm": 65.5184376024213
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "hz": 50.0,
+    "transfers": 4,
+    "samples": 84,
+    "bilateral": 84,
+    "other_contacts": 0,
+    "min_base_mm": 10.050329962260943
+  },
+  "rows": [
+    {
+      "body": "man_f2",
+      "samples": 12,
+      "bilateral": 12,
+      "other": [],
+      "min_base_mm": 10.050329962260943
+    },
+    {
+      "body": "man_e7",
+      "samples": 18,
+      "bilateral": 18,
+      "other": [],
+      "min_base_mm": 10.066162612599996
+    },
+    {
+      "body": "man_g2",
+      "samples": 18,
+      "bilateral": 18,
+      "other": [],
+      "min_base_mm": 10.052084079273111
+    },
+    {
+      "body": "man_d8",
+      "samples": 36,
+      "bilateral": 36,
+      "other": [],
+      "min_base_mm": 94.31573619771373
+    }
+  ]
+}

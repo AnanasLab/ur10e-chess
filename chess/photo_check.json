@@ -1,0 +1,55 @@
+{
+  "empty_middle_ranks": [
+    {
+      "color": "dark",
+      "squares": 16,
+      "real_median_rgb": [
+        117.0,
+        107.0,
+        99.0
+      ],
+      "render_median_rgb": [
+        103.0,
+        96.0,
+        93.0
+      ],
+      "median_abs_difference_rgb": [
+        17.5,
+        16.0,
+        17.5
+      ]
+    },
+    {
+      "color": "light",
+      "squares": 16,
+      "real_median_rgb": [
+        253.5,
+        244.0,
+        195.0
+      ],
+      "render_median_rgb": [
+        248.5,
+        227.0,
+        191.5
+      ],
+      "median_abs_difference_rgb": [
+        4.0,
+        7.0,
+        16.0
+      ]
+    }
+  ],
+  "images_checked": 300,
+  "clock": {
+    "method": "Nearest training median of rocker dx/dy in the fixed wrist crop. Diagnostic only.",
+    "median_dx_dy_negative_neutral_positive": [
+      -0.12725615578387195,
+      -0.148216952740104,
+      -0.17082785901597958
+    ],
+    "train": 255,
+    "test": 30,
+    "correct": 30,
+    "raw_real_dx_dy": -0.18666012759986816
+  }
+}

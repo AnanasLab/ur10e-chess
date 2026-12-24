@@ -1,0 +1,11 @@
+[Event "Sorbonne simulation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "script"]
+[Black "script"]
+[Result "*"]
+[FEN "r3k3/3p4/8/4P3/8/8/8/R3K3 b Qq - 0 1"]
+[SetUp "1"]
+
+1... d5 2. exd6 O-O-O 3. O-O-O *

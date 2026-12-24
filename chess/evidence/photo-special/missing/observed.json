@@ -1,0 +1,29 @@
+{
+  "frames": 2,
+  "raw_yolo_exact": 1,
+  "neural_exact": 2,
+  "final_exact": 2,
+  "board_center_mm": {
+    "n": 9,
+    "mean": 0.15052825064766656,
+    "median": 0.10603192260008233,
+    "p95": 0.35677016503801406,
+    "max": 0.3586980407280453,
+    "min": 0.030344276863913777
+  },
+  "knight_directed_deg": null,
+  "table_instances": 1,
+  "table_reported": 1,
+  "table_located_within_15mm": 1,
+  "table_class_and_location_correct": 1,
+  "table_exact_frames": 2,
+  "table_error_mm": {
+    "n": 1,
+    "mean": 0.9923311387252574,
+    "median": 0.9923311387252574,
+    "p95": 0.9923311387252574,
+    "max": 0.9923311387252574,
+    "min": 0.9923311387252574
+  },
+  "table_failures": []
+}

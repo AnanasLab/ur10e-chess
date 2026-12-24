@@ -1,0 +1,183 @@
+{
+  "rounded": {
+    "rounded": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1245
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 17,
+        "correct_squares": 1337
+      },
+      "errors": {
+        "c6.>P": 2,
+        "g2P>.": 3,
+        "g6.>P": 1,
+        "c6.>p": 1
+      }
+    },
+    "rounded.onnx.35": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1291
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 19,
+        "correct_squares": 1340
+      },
+      "errors": {
+        "d8q>k": 2,
+        "e8k>q": 2
+      }
+    },
+    "rounded.onnx.65": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1288
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 20,
+        "correct_squares": 1342
+      },
+      "errors": {
+        "d8q>k": 1,
+        "e8k>q": 1
+      }
+    }
+  },
+  "sculpt": {
+    "sculpt": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1287
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 18,
+        "correct_squares": 1339
+      },
+      "errors": {
+        "g6.>P": 2,
+        "g2P>.": 2,
+        "c6.>p": 1
+      }
+    },
+    "sculpt.onnx.35": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1300
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 21,
+        "correct_squares": 1344
+      },
+      "errors": {}
+    },
+    "sculpt.onnx.65": {
+      "raw": {
+        "frames": 21,
+        "exact": 1,
+        "correct_squares": 1302
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 21,
+        "correct_squares": 1344
+      },
+      "errors": {}
+    }
+  },
+  "regfit": {
+    "regfit": {
+      "raw": {
+        "frames": 21,
+        "exact": 1,
+        "correct_squares": 1278
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 20,
+        "correct_squares": 1343
+      },
+      "errors": {
+        "c6.>p": 1
+      }
+    },
+    "regfit.onnx.35": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1300
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 21,
+        "correct_squares": 1344
+      },
+      "errors": {}
+    },
+    "regfit.onnx.65": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1294
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 21,
+        "correct_squares": 1344
+      },
+      "errors": {}
+    }
+  },
+  "metric": {
+    "metric": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1281
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 21,
+        "correct_squares": 1344
+      },
+      "errors": {}
+    },
+    "metric.onnx.35": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1301
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 21,
+        "correct_squares": 1344
+      },
+      "errors": {}
+    },
+    "metric.onnx.65": {
+      "raw": {
+        "frames": 21,
+        "exact": 0,
+        "correct_squares": 1294
+      },
+      "kit": {
+        "frames": 21,
+        "exact": 21,
+        "correct_squares": 1344
+      },
+      "errors": {}
+    }
+  }
+}

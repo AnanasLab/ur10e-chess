@@ -1,0 +1,14 @@
+#!/bin/bash
+set -eo pipefail
+umask 077
+here=$(cd -P -- "$(dirname -- "$0")" && pwd)
+cd "$HOME/basketball"
+source "$HOME/basketball/env.sh"
+export PYTHONPATH="$HOME/basketball/deps:$HOME/.local/share/sorbonne-align/sdk:$HOME/ruka/.docker_python_user/lib/python3.12/site-packages:$PYTHONPATH"
+export PYTHONPATH="$here:$here/live:$here/perception3:$HOME/basketball:$PYTHONPATH"
+export CHESS_ML_LIB="$HOME/chess-perception-experiments/lightfit-v3-dec11/experiment/ml-env/lib/python3.12/site-packages"
+export PATH="$HOME/chess-play/stockfish/usr/games:$PATH"
+export CHESS_RUNS="$HOME/chess-play/runs"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2
+cd "$here"
+exec "$HOME/ruka/venv/bin/python" -u validate_server.py "$@"

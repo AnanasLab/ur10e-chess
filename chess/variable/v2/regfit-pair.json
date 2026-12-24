@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "frames": 48,
+    "black": 24,
+    "position": 26,
+    "clock_read": 44,
+    "color_and_turn": 44,
+    "position_color_turn_button_within_5mm": 25,
+    "white": 24
+  },
+  "button_mm_median_p95_max": [
+    0.6500627815817384,
+    2.013903090468465,
+    2.716902515478414
+  ]
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.venv/
+.env*
+*.pem
+*.key
+*.mp4
+*.mov
+*.log
+runs/
+.cache/
+.pytest_cache/

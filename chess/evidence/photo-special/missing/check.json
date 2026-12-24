@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "fen": "3r4/P6k/8/8/3Q4/8/8/7K b - - 0 1",
+  "moves": "Rxd4 a8=N",
+  "seed": 0,
+  "weights": {
+    "vision_grid.onnx": "304acd8ad31a52e144ccc3a78b846eb79b75b260e5f4842e26bb69a1d5b1cd88",
+    "vision_yolo.onnx": "fb2cdc851072b51336d85bc8418c29c4dbdfaf2cac0f00d21fa6498dc2f4f87c",
+    "vision_detail.onnx": "dc4954f67eaacec067098c1f74a7bcf339543faca3952a649e71b551c7ac73e5"
+  },
+  "sim_s": 11.430999999999104,
+  "skipped": "No captured N visible. Move skipped before touching the board.",
+  "extra_motion_s": 0,
+  "transfers": 2,
+  "max_landing_mm": 0.9596128067833736
+}

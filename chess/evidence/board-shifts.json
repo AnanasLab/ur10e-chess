@@ -1,0 +1,317 @@
+[
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": -20,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.01866735746702141
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": -20,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.018248335079683136
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": -20,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.018758603315261996
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": -10,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.03053865250135364
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": -10,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.030497552527376754
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": -10,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.03044400809475644
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 0,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.022461704572764887
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 0,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.0
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 0,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.02257560402414848
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 10,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.019353090387149115
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 10,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.01949241519480744
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 10,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.020076370363766183
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 20,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.014177144198233595
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 20,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.014204817520367822
+  },
+  {
+    "file": "evidence/cameras/live2.png",
+    "angle": 20,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.01491251983231319
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": -20,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.13911711470765434
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": -20,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.1408228165400024
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": -20,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.1399499733298603
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": -10,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.10526575180379809
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": -10,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.1062609019140063
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": -10,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.10544604943556485
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 0,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.044601834556777534
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 0,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.0
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 0,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.04462074856314445
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 10,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.05437591067173183
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 10,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.07745789511725937
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 10,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.05432461531656862
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 20,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.05307588569200485
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 20,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.033632802420533216
+  },
+  {
+    "file": "evidence/budapest/view-000.png",
+    "angle": 20,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.03560055962870153
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": -20,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 1.2909193962315417
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": -20,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 1.2904020094968962
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": -20,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 1.2901881734824434
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": -10,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.04293088590139578
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": -10,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.04340326270248289
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": -10,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.04176200861535718
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 0,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 1.321768733526059
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 0,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.0
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 0,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 1.3222219133829245
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 10,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 1.3080386271047573
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 10,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 1.3060812919417222
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 10,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 1.3077801212259559
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 20,
+    "dx": -75,
+    "dy": 18,
+    "max_corner_px": 0.6467260553773423
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 20,
+    "dx": 0,
+    "dy": 0,
+    "max_corner_px": 0.6461053193855539
+  },
+  {
+    "file": "evidence/budapest/view-016.png",
+    "angle": 20,
+    "dx": 65,
+    "dy": 25,
+    "max_corner_px": 0.6461322616554657
+  }
+]

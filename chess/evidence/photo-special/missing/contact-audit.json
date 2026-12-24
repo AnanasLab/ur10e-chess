@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "hz": 50.0,
+    "transfers": 2,
+    "samples": 64,
+    "bilateral": 64,
+    "other_contacts": 0,
+    "min_base_mm": 10.09220032411971
+  },
+  "rows": [
+    {
+      "body": "man_d4",
+      "samples": 38,
+      "bilateral": 38,
+      "other": [],
+      "min_base_mm": 10.318925275697593
+    },
+    {
+      "body": "man_d8",
+      "samples": 26,
+      "bilateral": 26,
+      "other": [],
+      "min_base_mm": 10.09220032411971
+    }
+  ]
+}

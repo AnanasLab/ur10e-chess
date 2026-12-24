@@ -1,0 +1,11 @@
+[Event "Sorbonne simulation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "script"]
+[Black "script"]
+[Result "*"]
+[FEN "3r4/P6k/8/8/3B4/8/8/7K b - - 0 1"]
+[SetUp "1"]
+
+1... Rxd4 2. a8=B *

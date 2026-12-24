@@ -1,0 +1,109 @@
+{
+  "frames": 62,
+  "raw_yolo_exact": 62,
+  "neural_exact": 62,
+  "final_exact": 62,
+  "board_center_mm": {
+    "n": 1498,
+    "mean": 0.08160584054450157,
+    "median": 0.0633681209470695,
+    "p95": 0.1925553804958668,
+    "max": 0.2860849895212581,
+    "min": 0.006520167325111128
+  },
+  "knight_directed_deg": {
+    "n": 102,
+    "mean": 0.2228689653303105,
+    "median": 0.26768992469031283,
+    "p95": 0.2961295116033625,
+    "max": 0.3002331998693251,
+    "min": 0.0010750705495386106
+  },
+  "table_instances": 486,
+  "table_reported": 474,
+  "table_located_within_15mm": 474,
+  "table_class_and_location_correct": 474,
+  "table_exact_frames": 50,
+  "table_error_mm": {
+    "n": 474,
+    "mean": 0.6541552799715683,
+    "median": 0.6742473012816191,
+    "p95": 1.1228521144782235,
+    "max": 1.1229778778158659,
+    "min": 0.13336882939781905
+  },
+  "table_failures": [
+    {
+      "ply": 50,
+      "expected": 14,
+      "reported": 13,
+      "correct": 13
+    },
+    {
+      "ply": 51,
+      "expected": 14,
+      "reported": 13,
+      "correct": 13
+    },
+    {
+      "ply": 52,
+      "expected": 14,
+      "reported": 13,
+      "correct": 13
+    },
+    {
+      "ply": 53,
+      "expected": 15,
+      "reported": 14,
+      "correct": 14
+    },
+    {
+      "ply": 54,
+      "expected": 15,
+      "reported": 14,
+      "correct": 14
+    },
+    {
+      "ply": 55,
+      "expected": 16,
+      "reported": 15,
+      "correct": 15
+    },
+    {
+      "ply": 56,
+      "expected": 16,
+      "reported": 15,
+      "correct": 15
+    },
+    {
+      "ply": 57,
+      "expected": 17,
+      "reported": 16,
+      "correct": 16
+    },
+    {
+      "ply": 58,
+      "expected": 17,
+      "reported": 16,
+      "correct": 16
+    },
+    {
+      "ply": 59,
+      "expected": 17,
+      "reported": 16,
+      "correct": 16
+    },
+    {
+      "ply": 60,
+      "expected": 17,
+      "reported": 16,
+      "correct": 16
+    },
+    {
+      "ply": 61,
+      "expected": 17,
+      "reported": 16,
+      "correct": 16
+    }
+  ]
+}

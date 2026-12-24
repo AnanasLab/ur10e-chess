@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eo pipefail
+umask 077
+here=$(cd -P -- "$(dirname -- "$0")" && pwd)
+cd "$HOME/basketball"
+source "$HOME/basketball/env.sh"
+export PYTHONPATH="$HOME/basketball/deps:$HOME/.local/share/sorbonne-align/sdk:$HOME/ruka/.docker_python_user/lib/python3.12/site-packages:$PYTHONPATH"
+export PYTHONPATH="$here/..:$here/../live:$here/../perception3:$HOME/basketball:$PYTHONPATH"
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 SORBONNE_KIT_PHYSICS_THREADS=5
+cd "$here"
+ulimit -c 0
+exec "$HOME/ruka/venv/bin/python" -X faulthandler -u shift_check.py "$@"

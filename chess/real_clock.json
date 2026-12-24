@@ -1,0 +1,7 @@
+{
+  "below_midplane_mm": 7.5,
+  "reference": "Top face of the Sorbonne rocker at its midpoint, measured from wrist and shoulder. Offset along negative table normal for the calibrated nominal pad tip.",
+  "first_unswitched_mm": 5.0,
+  "second_switched_mm": 9.0,
+  "physical_test_at_7_5_mm": false
+}

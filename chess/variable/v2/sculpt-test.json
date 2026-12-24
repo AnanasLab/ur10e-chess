@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "checked": 480,
+    "test": 48,
+    "localized": 48,
+    "near_color_correct": 48,
+    "wrist_clock_read": 25,
+    "wrist_clock_turn_correct": 25,
+    "raw_squares": 3049,
+    "raw_exact": 29,
+    "kit_squares": 3058,
+    "kit_exact": 36,
+    "matched_pieces": 944,
+    "matched_knights": 103
+  },
+  "center_mm_median_p95_max": [
+    0.28330292023434867,
+    1.0507156061562866,
+    3.3350471341056713
+  ],
+  "knight_deg_median_p95_max": [
+    2.979224935195544,
+    22.884663418068833,
+    92.00744700910458
+  ]
+}
