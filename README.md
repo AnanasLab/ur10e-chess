@@ -1,22 +1,16 @@
 # UR10e · Шахматы
 
-**Владислав Кузнецов самостоятельно разработал всю систему роботизированных шахмат** — от распознавания позиции и планирования захватов до управления рукой и шахматными часами.
+UR10e распознаёт позицию на доске, переносит фигуры и нажимает на часы. Робот может играть с человеком или выполнять ходы двух шахматных движков за обе стороны.
 
-В режиме **игры с человеком** UR10e делает свой ход и ждёт ответа за доской. В режиме **движок против движка** одна рука играет за обе стороны. Третий режим — **воспроизведение готовой партии**. В ролике ниже робот повторяет 50 полуходов шестой партии Гукеша и Синдарова по записи PGN.
+<p align="center"><a href="https://github.com/AnanasLab/ur10e-chess/releases/download/gallery-v1/game6-8x.mp4"><img src="media/demo.gif" alt="Гукеш — Синдаров · шестая партия · три ракурса"></a><br><sub>Гукеш — Синдаров · шестая партия · три ракурса</sub></p>
 
-<!-- film-start -->
-<p align="center"><a href="https://github.com/AnanasLab/ur10e-chess/releases/download/gallery-v1/game6-8x.mp4"><img src="media/demo.gif" alt="Шестая партия · монтаж трёх записей, повтор ×8"></a><br><sub>Шестая партия · монтаж трёх записей, повтор ×8</sub></p>
+**[Посмотреть партию · ×8](https://github.com/AnanasLab/ur10e-chess/releases/download/gallery-v1/game6-8x.mp4)** · [Видеогалерея](GALLERY.md)
 
-**[▶ Скачать демо](https://github.com/AnanasLab/ur10e-chess/releases/download/gallery-v1/game6-8x.mp4)** &nbsp; · &nbsp; **[Галерея · 16 видео](GALLERY.md)** &nbsp; · &nbsp; [Все файлы](https://github.com/AnanasLab/ur10e-chess/releases/tag/gallery-v1)
-
-<sub>ANANASLAB &nbsp; / &nbsp; UR10e</sub> &nbsp; [Цифровой двойник](https://github.com/AnanasLab/ur10e-sim) &nbsp; · &nbsp; [Зимний хакатон](https://github.com/AnanasLab/ur10e-winter) &nbsp; · &nbsp; [Настольный теннис](https://github.com/AnanasLab/ur10e-pingpong)
-<!-- film-end -->
-
-Один манипулятор играет за обе стороны, переносит фигуры, нажимает часы и восстанавливает позицию по изображениям. Для симуляции используются MuJoCo, Cycles и Isaac Sim. Отдельный контроллер управляет физическим стендом.
+В ролике робот воспроизводит 50 полуходов по [записи PGN](chess-design/game6.pgn). В этом режиме ходы заданы заранее.
 
 [Симуляция и тесты](chess/README.md) · [Эксперимент на стенде](real/README.md) · [Версия axis-1213-v1](stand/README.md)
 
-[PGN шестой партии](chess-design/game6.pgn) · Монтаж объединяет фрагменты трёх записей реального стенда. Для каждого хода можно сверить [исходный фрагмент и границы кадров](chess-design/edit.json). [Полная версия](https://github.com/AnanasLab/ur10e-chess/releases/download/gallery-v1/game6.mp4) длится 28 мин 45 с.
+Монтаж объединяет фрагменты трёх записей реального стенда. Для каждого хода можно сверить [исходный фрагмент и границы кадров](chess-design/edit.json). [Полная версия](https://github.com/AnanasLab/ur10e-chess/releases/download/gallery-v1/game6.mp4) длится 28 мин 45 с.
 
 ## С чего начать
 
@@ -62,3 +56,7 @@ python -m unittest discover -v
 ## Настройка путей
 
 В открытой версии `robot-lab`, `/home/robot` и `/Users/user` служат примерами. Укажите собственные пути и псевдонимы в локальной конфигурации. Офлайн-проверки не требуют доступа к стенду. Переменная `UR10E_HOST` задаёт адрес контроллера для драйвера стенда. По умолчанию указан неразрешимый домен `ur10e.invalid`.
+
+---
+
+<sub>ANANASLAB &nbsp; / &nbsp; UR10e</sub> &nbsp; [Цифровой двойник](https://github.com/AnanasLab/ur10e-sim) &nbsp; · &nbsp; [Зимний хакатон](https://github.com/AnanasLab/ur10e-winter) &nbsp; · &nbsp; [Настольный теннис](https://github.com/AnanasLab/ur10e-pingpong)
